@@ -9,3 +9,4 @@ GitHub 에서 또 고친 줄입니다.
 - 예: 새 기능은 add-기능이름 브랜치에서 만듭니다.
 GitHub Desktop 으로 한 줄 더 적었습니다.
 GitHub 화면에서 한 줄 더 고쳤습니다.
+desktop-note 브랜치에서 적은 줄입니다.
